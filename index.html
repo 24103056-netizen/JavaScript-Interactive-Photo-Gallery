@@ -4,44 +4,79 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Interactive Photo Gallery</title>
+
+    <title>My Interactive Photo Gallery</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <h1>My Photo Gallery</h1>
+    <h1>My Interactive Photo Gallery</h1>
+
+    <h2>Explore Beautiful Nature</h2>
+
+    <p class="intro">
+        Move your mouse over an image or use your keyboard
+        to see the image displayed below.
+    </p>
 
     <div id="image">
         Hover over an image below to display here.
     </div>
 
     <div class="gallery">
-        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=400"
+
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600"
              alt="Beautiful mountain landscape"
              onmouseover="upDate(this)"
-             onmouseout="undo()">
+             onmouseleave="undo()"
+             onfocus="upDate(this)"
+             onblur="undo()">
 
-        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=400"
-             alt="Beautiful lake and mountains"
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600"
+             alt="Peaceful lake surrounded by mountains"
              onmouseover="upDate(this)"
-             onmouseout="undo()">
+             onmouseleave="undo()"
+             onfocus="upDate(this)"
+             onblur="undo()">
 
-        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400"
-             alt="Beautiful beach"
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600"
+             alt="Beautiful tropical beach"
              onmouseover="upDate(this)"
-             onmouseout="undo()">
+             onmouseleave="undo()"
+             onfocus="upDate(this)"
+             onblur="undo()">
 
-        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=400"
-             alt="Sunrise in nature"
+        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600"
+             alt="Sunrise over green fields"
              onmouseover="upDate(this)"
-             onmouseout="undo()">
+             onmouseleave="undo()"
+             onfocus="upDate(this)"
+             onblur="undo()">
 
-        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400"
-             alt="Green forest"
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600"
+             alt="Beautiful green forest"
              onmouseover="upDate(this)"
-             onmouseout="undo()">
+             onmouseleave="undo()"
+             onfocus="upDate(this)"
+             onblur="undo()">
+
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600"
+             alt="Snow covered mountain peaks"
+             onmouseover="upDate(this)"
+             onmouseleave="undo()"
+             onfocus="upDate(this)"
+             onblur="undo()">
+
     </div>
 
+    <footer>
+        <p>Created for my JavaScript assignment.</p>
+    </footer>
+
     <script src="script.js"></script>
+
 </body>
 </html>
+
